@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "F1",
+  "source_name": "OSHA Outreach Training Program FAQ",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.osha.gov/training/outreach/faq",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F2",
+  "source_name": "OSHA Outreach Training Program FAQ",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.osha.gov/training/outreach/faq",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F3",
+  "source_name": "OSHA Outreach Training Program FAQ",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.osha.gov/training/outreach/faq",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F4",
+  "source_name": "OSHA Outreach Training Program FAQ",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.osha.gov/training/outreach/faq",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F5",
+  "source_name": "OSHA 29 CFR 1910.147",
+  "published": "not stated",
+  "as_of": "current regulation text",
+  "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F6",
+  "source_name": "OSHA 29 CFR 1910.147",
+  "published": "not stated",
+  "as_of": "current regulation text",
+  "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F7",
+  "source_name": "OSHA 29 CFR 1910.332",
+  "published": "not stated",
+  "as_of": "current regulation text",
+  "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.332",
+  "status": "CORRECTED"
+ },
+ {
+  "id": "F8",
+  "source_name": "OSHA Letter of Interpretation, 2004-11-04",
+  "published": "2004-11-04",
+  "as_of": "2004-11-04",
+  "source_url": "https://www.osha.gov/laws-regs/standardinterpretations/2004-11-04-0",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F9",
+  "source_name": "OSHA Letter of Interpretation, 2006-11-14",
+  "published": "2006-11-14",
+  "as_of": "2006-11-14",
+  "source_url": "https://www.osha.gov/laws-regs/standardinterpretations/2006-11-14",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F10",
+  "source_name": "EHS Insight (blog)",
+  "published": "2026-09-02",
+  "as_of": "page dated 2026-09-02",
+  "source_url": "https://www.ehsinsight.com/blog/arc-flash-training-osha-nfpa-70e",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F11",
+  "source_name": "Electrical Training ALLIANCE, Cable Splicing Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://electricaltrainingalliance.org/training/CableSplicingCertification",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F12",
+  "source_name": "Electrical Training ALLIANCE, Cable Splicing Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://electricaltrainingalliance.org/training/CableSplicingCertification",
+  "status": "STALE"
+ },
+ {
+  "id": "F13",
+  "source_name": "O*NET OnLine (certification listing, third-party aggregator)",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.onetonline.org/link/certinfo/5415-B",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F14",
+  "source_name": "Fiber Optic Association (FOA) Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.thefoa.org/Certs.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F15",
+  "source_name": "NICET Fire Alarm Systems certification requirements",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/certification-requirements",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F16",
+  "source_name": "NICET Fire Alarm Systems certification requirements",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/certification-requirements",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F17",
+  "source_name": "NOVA Data Center Operations program",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.nvcc.edu/academics/programs/data-center-operations.html",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F18",
+  "source_name": "NOVA Data Center Operations program",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.nvcc.edu/academics/programs/data-center-operations.html",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F19",
+  "source_name": "NETA Technician Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://netaworld.connectedcommunity.org/about/technician-certification",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F20",
+  "source_name": "NETA Technician Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://netaworld.connectedcommunity.org/about/technician-certification",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F21",
+  "source_name": "NETA Technician Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://netaworld.connectedcommunity.org/about/technician-certification",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F22",
+  "source_name": "NETA Technician Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://netaworld.connectedcommunity.org/about/technician-certification",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F23",
+  "source_name": "NETA Technician Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://netaworld.connectedcommunity.org/about/technician-certification",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F24",
+  "source_name": "NETA Technician Certification",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://netaworld.connectedcommunity.org/about/technician-certification",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F25",
+  "source_name": "IPS-Integrated Project Services, Commissioning Data Centers",
+  "published": "not stated",
+  "as_of": "page undated, copyright 2026",
+  "source_url": "https://www.ipsdb.com/happenings/insights/commissioning-data-centers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F26",
+  "source_name": "IPS-Integrated Project Services, Commissioning Data Centers",
+  "published": "not stated",
+  "as_of": "page undated, copyright 2026",
+  "source_url": "https://www.ipsdb.com/happenings/insights/commissioning-data-centers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F27",
+  "source_name": "AABC Commissioning Group (ACG), applying for CxA",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.commissioning.org/applyingforcxacertification",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F28",
+  "source_name": "EGSA Certification FAQs",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://egsa.org/Certification/FAQs",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F29",
+  "source_name": "Uptime Institute AOS",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://uptimeinstitute.com/education/accredited-operations-specialist-aos",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F30",
+  "source_name": "Uptime Institute AOS",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://uptimeinstitute.com/education/accredited-operations-specialist-aos",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F31",
+  "source_name": "Uptime Institute AOS",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://uptimeinstitute.com/education/accredited-operations-specialist-aos",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F32",
+  "source_name": "Uptime Institute ATD",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://uptimeinstitute.com/education/accredited-tier-designer-atd",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F33",
+  "source_name": "Uptime Institute CDCTP",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://uptimeinstitute.com/education/certified-data-center-technician-professional-cdctp",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F34",
+  "source_name": "Schneider Electric free data center online courses",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://www.se.com/au/en/work/services/training/energy-university/data-center-free-online-training-courses.jsp",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F35",
+  "source_name": "American Public Power Association",
+  "published": "May 3, 2025",
+  "as_of": "announced May 2025",
+  "source_url": "https://www.publicpower.org/periodical/article/google-unveils-support-effort-train-100000-electrical-workers-and-30000-new-apprentices",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F36",
+  "source_name": "Google blog",
+  "published": "not stated",
+  "as_of": "five years from 2025 announcement",
+  "source_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/electrical-workers-ai-training/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F37",
+  "source_name": "IBEW",
+  "published": "August 1, 2026",
+  "as_of": "announced June 11, 2026 (per IBEW article)",
+  "source_url": "https://ibew.org/google-funding-means-more-jobs-training-for-ibew-members/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F38",
+  "source_name": "IBEW",
+  "published": "August 1, 2026",
+  "as_of": "early 2025",
+  "source_url": "https://ibew.org/google-funding-means-more-jobs-training-for-ibew-members/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F39",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "2026-03-02",
+  "source_url": "https://www.fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F40",
+  "source_name": "Microsoft Careers, Datacenter Academy",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://careers.microsoft.com/us/en/datacenteracademy/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F41",
+  "source_name": "Meta (about.fb.com)",
+  "published": "June 8, 2026",
+  "as_of": "2026-06-08",
+  "source_url": "https://about.fb.com/news/2026/06/americas-workforce-academy-free-skilled-trade-training/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F42",
+  "source_name": "Meta (about.fb.com)",
+  "published": "June 8, 2026",
+  "as_of": "2026 pilot",
+  "source_url": "https://about.fb.com/news/2026/06/americas-workforce-academy-free-skilled-trade-training/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F43",
+  "source_name": "Meta (about.fb.com)",
+  "published": "June 8, 2026",
+  "as_of": "2026-06",
+  "source_url": "https://about.fb.com/news/2026/06/americas-workforce-academy-free-skilled-trade-training/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F44",
+  "source_name": "Amazon AWS Work-Based Learning Program",
+  "published": "not stated",
+  "as_of": "current page, accessed 2026-12-06",
+  "source_url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services/data-centers/work-based-learning-program",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F45",
+  "source_name": "BLS JOLTS Table 22 (annual average quits rates by industry)",
+  "published": "not stated",
+  "as_of": "2025 annual average of monthly rates",
+  "source_url": "https://www.bls.gov/news.release/jolts.t22.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F46",
+  "source_name": "BLS JOLTS Table 22 (annual average quits rates by industry)",
+  "published": "not stated",
+  "as_of": "2025 annual average of monthly rates",
+  "source_url": "https://www.bls.gov/news.release/jolts.t22.htm",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F47",
+  "source_name": "BLS JOLTS Table 20 (annual average total separations rates by industry)",
+  "published": "not stated",
+  "as_of": "2025 annual average of monthly rates",
+  "source_url": "https://www.bls.gov/news.release/jolts.t20.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F48",
+  "source_name": "BLS JOLTS Table 20 (annual average total separations rates by industry)",
+  "published": "not stated",
+  "as_of": "2025 annual average of monthly rates",
+  "source_url": "https://www.bls.gov/news.release/jolts.t20.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F49",
+  "source_name": "BLS JOLTS Table 24 (annual average layoffs and discharges rates by industry)",
+  "published": "not stated",
+  "as_of": "2025 annual average of monthly rates",
+  "source_url": "https://www.bls.gov/news.release/jolts.t24.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F50",
+  "source_name": "BLS JOLTS Table 24 (annual average layoffs and discharges rates by industry)",
+  "published": "not stated",
+  "as_of": "2025 annual average of monthly rates",
+  "source_url": "https://www.bls.gov/news.release/jolts.t24.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F51",
+  "source_name": "BLS JOLTS Technical Note",
+  "published": "not stated",
+  "as_of": "current BLS JOLTS technical note",
+  "source_url": "https://www.bls.gov/news.release/jolts.tn.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F52",
+  "source_name": "BLS JOLTS Technical Note",
+  "published": "not stated",
+  "as_of": "current BLS JOLTS technical note",
+  "source_url": "https://www.bls.gov/news.release/jolts.tn.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F53",
+  "source_name": "BLS JOLTS Technical Note",
+  "published": "not stated",
+  "as_of": "current BLS JOLTS technical note",
+  "source_url": "https://www.bls.gov/news.release/jolts.tn.htm",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F54",
+  "source_name": "BLS JOLTS Technical Note",
+  "published": "not stated",
+  "as_of": "current BLS JOLTS technical note",
+  "source_url": "https://www.bls.gov/news.release/jolts.tn.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F55",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F56",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F57",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F58",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F59",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F60",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F61",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection, thousands)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F62",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection, thousands)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F63",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 annual average (projection, thousands)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F64",
+  "source_name": "BLS Occupational Outlook Handbook: Electricians",
+  "published": "not stated",
+  "as_of": "2025-35 (projection)",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F65",
+  "source_name": "BLS Employment Projections Table 1.10 (occupational separations and openings)",
+  "published": "not stated",
+  "as_of": "2025-35 (projection)",
+  "source_url": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F66",
+  "source_name": "Economic and Labour Relations Review (Cambridge): Factors associated with construction apprenticeship completion in the United States",
+  "published": "not stated",
+  "as_of": "January 2013 to June 2023",
+  "source_url": "https://www.cambridge.org/core/journals/the-economic-and-labour-relations-review/article/factors-associated-with-construction-apprenticeship-completion-in-the-united-states/BB2D801B59504EFD87D698887BD1DBDE",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F67",
+  "source_name": "Economic and Labour Relations Review (Cambridge): Factors associated with construction apprenticeship completion in the United States",
+  "published": "not stated",
+  "as_of": "January 2013 to June 2023",
+  "source_url": "https://www.cambridge.org/core/journals/the-economic-and-labour-relations-review/article/factors-associated-with-construction-apprenticeship-completion-in-the-united-states/BB2D801B59504EFD87D698887BD1DBDE",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F68",
+  "source_name": "Economic and Labour Relations Review (Cambridge): Factors associated with construction apprenticeship completion in the United States",
+  "published": "not stated",
+  "as_of": "January 2013 to June 2023",
+  "source_url": "https://www.cambridge.org/core/journals/the-economic-and-labour-relations-review/article/factors-associated-with-construction-apprenticeship-completion-in-the-united-states/BB2D801B59504EFD87D698887BD1DBDE",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F69",
+  "source_name": "Economic and Labour Relations Review (Cambridge): Factors associated with construction apprenticeship completion in the United States",
+  "published": "not stated",
+  "as_of": "January 2013 to June 2023",
+  "source_url": "https://www.cambridge.org/core/journals/the-economic-and-labour-relations-review/article/factors-associated-with-construction-apprenticeship-completion-in-the-united-states/BB2D801B59504EFD87D698887BD1DBDE",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F70",
+  "source_name": "Economic and Labour Relations Review (Cambridge): Factors associated with construction apprenticeship completion in the United States",
+  "published": "not stated",
+  "as_of": "January 2013 to June 2023",
+  "source_url": "https://www.cambridge.org/core/journals/the-economic-and-labour-relations-review/article/factors-associated-with-construction-apprenticeship-completion-in-the-united-states/BB2D801B59504EFD87D698887BD1DBDE",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F71",
+  "source_name": "Data Center Frontier, reporting Uptime Institute Staffing and Recruitment Survey 2023",
+  "published": "2023-12-21",
+  "as_of": "August-September 2023 survey",
+  "source_url": "https://datacenterfrontier.com/site-selection/article/33016766/data-centers-struggle-to-overcome-ongoing-staff-skills-shortages-uptime-institute",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F72",
+  "source_name": "Data Center Frontier, reporting Uptime Institute Staffing and Recruitment Survey 2023",
+  "published": "2023-12-21",
+  "as_of": "August-September 2023 survey",
+  "source_url": "https://datacenterfrontier.com/site-selection/article/33016766/data-centers-struggle-to-overcome-ongoing-staff-skills-shortages-uptime-institute",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F73",
+  "source_name": "Data Center Frontier, reporting Uptime Institute 2023 surveys",
+  "published": "2023-12-21",
+  "as_of": "2023",
+  "source_url": "https://datacenterfrontier.com/site-selection/article/33016766/data-centers-struggle-to-overcome-ongoing-staff-skills-shortages-uptime-institute",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F74",
+  "source_name": "Uptime Institute Intelligence, Data Report 160: Operators struggle to retain staff and fill vacant positions",
+  "published": "2024-11-14",
+  "as_of": "2024 survey (report dated 2024-11-14)",
+  "source_url": "https://intelligence.uptimeinstitute.com/resource/operators-struggle-retain-staff-and-fill-vacant-positions",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F75",
+  "source_name": "The Register, reporting Uptime Institute 15th Annual Global Data Center Survey",
+  "published": "2025-08-03",
+  "as_of": "2025 survey",
+  "source_url": "https://www.theregister.com/2025/08/03/capacity_planning_concern_datacenter_ops/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F76",
+  "source_name": "The Register, reporting Uptime Institute 15th Annual Global Data Center Survey",
+  "published": "2025-08-03",
+  "as_of": "2025 survey",
+  "source_url": "https://www.theregister.com/2025/08/03/capacity_planning_concern_datacenter_ops/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F77",
+  "source_name": "Network World, reporting Uptime Institute",
+  "published": "2026-07-30",
+  "as_of": "2026 survey (article dated 2026-07-30)",
+  "source_url": "https://www.networkworld.com/article/4203054/most-corporate-it-is-off-premises-ai-is-reshaping-infrastructure-uptime-reports.html",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F78",
+  "source_name": "Network World, reporting Uptime Institute",
+  "published": "2026-07-30",
+  "as_of": "2026 survey (article dated 2026-07-30)",
+  "source_url": "https://www.networkworld.com/article/4203054/most-corporate-it-is-off-premises-ai-is-reshaping-infrastructure-uptime-reports.html",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F79",
+  "source_name": "Data Center Knowledge, reporting DataX Connect",
+  "published": "2025-09-23",
+  "as_of": "2025 Data Centre Salary Survey (article dated 2025-09-23)",
+  "source_url": "https://www.datacenterknowledge.com/data-center-career-development/data-center-talent-crisis-40-of-staff-plan-job-changes-despite-rising-salaries",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F80",
+  "source_name": "Data Center Knowledge, reporting DataX Connect",
+  "published": "2025-09-23",
+  "as_of": "2025 Data Centre Salary Survey (article dated 2025-09-23)",
+  "source_url": "https://www.datacenterknowledge.com/data-center-career-development/data-center-talent-crisis-40-of-staff-plan-job-changes-despite-rising-salaries",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F81",
+  "source_name": "NCCER Newsroom, reporting ABC",
+  "published": "2026-02-11",
+  "as_of": "2026 estimate (published 2026-02-11)",
+  "source_url": "https://www.nccer.org/newsroom/report-construction-needs-349k-new-workers-in-2026/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F82",
+  "source_name": "NCCER Newsroom, reporting ABC",
+  "published": "2026-02-11",
+  "as_of": "2026 estimate",
+  "source_url": "https://www.nccer.org/newsroom/report-construction-needs-349k-new-workers-in-2026/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F83",
+  "source_name": "ENR: Contractors struggle to fill craft positions, AGC survey finds",
+  "published": "2024-08-29",
+  "as_of": "July-August 2024 survey",
+  "source_url": "https://www.enr.com/articles/59205-contractors-struggle-to-fill-craft-positions-agc-survey-finds",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F84",
+  "source_name": "BLS Current Population Survey Table 11b (employed people by detailed occupation and age)",
+  "published": "not stated",
+  "as_of": "2025 annual averages (11 months, October excluded)",
+  "source_url": "https://www.bls.gov/cps/cpsaat11b.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F85",
+  "source_name": "Construction Industry Institute, Attracting and Maintaining A Skilled Workforce (RR135-11)",
+  "published": "1999-05-01",
+  "as_of": "1999 report (RR135-11)",
+  "source_url": "https://www.construction-institute.org/attracting-and-maintaining-a-skilled-workforce",
+  "status": "VERIFIED-WF"
+ },
+ {
+  "id": "F86",
+  "source_name": "BLS Employee Tenure Table 5 (median years with current employer by industry)",
+  "published": "not stated",
+  "as_of": "January 2026",
+  "source_url": "https://www.bls.gov/news.release/tenure.t05.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F87",
+  "source_name": "The Next Web, reporting CNBC",
+  "published": "2026-11-29",
+  "as_of": "November 2026 (single anecdote)",
+  "source_url": "https://thenextweb.com/news/abilene-builders-tell-cnbc-ai-data-centres-are-luring-away-their-workers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F88",
+  "source_name": "The Next Web, reporting CNBC",
+  "published": "2026-11-29",
+  "as_of": "November 2026 (single anecdote)",
+  "source_url": "https://thenextweb.com/news/abilene-builders-tell-cnbc-ai-data-centres-are-luring-away-their-workers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F89",
+  "source_name": "ACHR News: Megaprojects and Data Centers are Reshaping the Labor Market",
+  "published": "2026-09-10",
+  "as_of": "September 2026",
+  "source_url": "https://www.achrnews.com/articles/166661-megaprojects-and-data-centers-are-reshaping-the-labor-market",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F90",
+  "source_name": "Rosendin company history page",
+  "published": "not stated",
+  "as_of": "average annual revenue, as stated 2026",
+  "source_url": "https://www.rosendin.com/company/history/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F91",
+  "source_name": "Rosendin company history page",
+  "published": "not stated",
+  "as_of": "2026",
+  "source_url": "https://www.rosendin.com/company/history/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F92",
+  "source_name": "Rosendin news page footer",
+  "published": "not stated",
+  "as_of": "2026",
+  "source_url": "https://www.rosendin.com/news/amid-data-center-boom-rosendin-parent-expands-executive-structure",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F93",
+  "source_name": "Quanta Services, Cupertino Electric company page",
+  "published": "not stated",
+  "as_of": "2026",
+  "source_url": "https://www.quantaservices.com/companies/cupertino-electric-inc",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F94",
+  "source_name": "ENR",
+  "published": "not stated",
+  "as_of": "2025 (ENR specialty contractor article)",
+  "source_url": "https://www.enr.com/articles/62255-mmr-group-rides-wave-of-energy-data-center-sectors",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F95",
+  "source_name": "ENR",
+  "published": "not stated",
+  "as_of": "2024",
+  "source_url": "https://www.enr.com/articles/62255-mmr-group-rides-wave-of-energy-data-center-sectors",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F96",
+  "source_name": "Louisiana Economic Development",
+  "published": "2025-10-06",
+  "as_of": "2025-10-06",
+  "source_url": "https://www.opportunitylouisiana.gov/news/mmr-group-expands-louisiana-footprint-with-55-2-million-investment-in-lafayette-to-serve-growing-tech-markets",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F97",
+  "source_name": "Louisiana Economic Development",
+  "published": "2025-10-06",
+  "as_of": "2025-10-06",
+  "source_url": "https://www.opportunitylouisiana.gov/news/mmr-group-expands-louisiana-footprint-with-55-2-million-investment-in-lafayette-to-serve-growing-tech-markets",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F98",
+  "source_name": "Faith Technologies Incorporated news release",
+  "published": "2026-02-24",
+  "as_of": "2026-02-24",
+  "source_url": "https://www.faithtechinc.com/news-and-insights/news/fti-expands-nationwide-data-center-service-capabilities-and-talent-to-meet-rapid-growth/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F99",
+  "source_name": "Louisiana Economic Development",
+  "published": "2026-06-09",
+  "as_of": "2026-06-09",
+  "source_url": "https://www.opportunitylouisiana.gov/news/faith-technologies-incorporated-to-power-northeast-louisiana-growth-with-80-5-million-investment",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F100",
+  "source_name": "BizTimes Milwaukee",
+  "published": "2015-05-27",
+  "as_of": "2015",
+  "source_url": "https://biztimes.com/faith-technologies-to-hire-800",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F101",
+  "source_name": "Faith Technologies Incorporated news release",
+  "published": "2026-02-24",
+  "as_of": "2026-02-24",
+  "source_url": "https://www.faithtechinc.com/news-and-insights/news/fti-expands-nationwide-data-center-service-capabilities-and-talent-to-meet-rapid-growth/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F102",
+  "source_name": "New England Real Estate Journal",
+  "published": "2012-09-27",
+  "as_of": "2012-09-27",
+  "source_url": "https://nerej.com/wayne-j-griffin-electric-completes-electrical-installation-work-on-dassault-systemes-data-center-and-tenant-fit-up",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F103",
+  "source_name": "Virginia Business",
+  "published": "2026-12-03",
+  "as_of": "2026 (reported)",
+  "source_url": "https://virginiabusiness.com/m-c-dean-steel-fabricator-launch-jv-for-data-center-parts/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F104",
+  "source_name": "Virginia Business",
+  "published": "2026-12-03",
+  "as_of": "2026",
+  "source_url": "https://virginiabusiness.com/m-c-dean-steel-fabricator-launch-jv-for-data-center-parts/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F105",
+  "source_name": "M.C. Dean",
+  "published": "not stated",
+  "as_of": "two-year project, undated",
+  "source_url": "https://www.mcdean.com/modular-innovation-expanding-nova-cloud-infrastructure/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F106",
+  "source_name": "EC&M 2026 Top 50 Electrical Contractors",
+  "published": "not stated",
+  "as_of": "2025",
+  "source_url": "https://www.ecmweb.com/top-50-electrical-contractors/document/55405484/2026-top-50-electrical-contractors",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F107",
+  "source_name": "MYR Group news",
+  "published": "2025",
+  "as_of": "2024 revenue, ENR 2025 lists",
+  "source_url": "https://myrgroup.com/news/myr-group-ranked-in-the-top-10-on-enrs-top-600-specialty-contractors-and-top-50-electrical-firms-lists/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F108",
+  "source_name": "MYR Group home page",
+  "published": "not stated",
+  "as_of": "2026",
+  "source_url": "https://myrgroup.com/",
+  "status": "CORRECTED"
+ },
+ {
+  "id": "F109",
+  "source_name": "Equinix FY2025 Form 10-K (sec.gov)",
+  "published": "not stated",
+  "as_of": "2025-12-31",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/eqix-20251231.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F110",
+  "source_name": "Equinix FY2025 Form 10-K (sec.gov)",
+  "published": "not stated",
+  "as_of": "2025-12-31",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/eqix-20251231.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F111",
+  "source_name": "Fortune",
+  "published": "2026-05-20",
+  "as_of": "2026-05",
+  "source_url": "https://fortune.com/2026/05/20/how-the-ai-data-center-boom-has-transformed-the-worlds-largest-commercial-real-estate-company/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F112",
+  "source_name": "Meta newsroom",
+  "published": "2026-04-20",
+  "as_of": "2026-04-20",
+  "source_url": "https://about.fb.com/news/2026/04/meta-cbre-invest-in-american-jobs-new-fiber-technician-training-program/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F113",
+  "source_name": "CBS News",
+  "published": "2026-06-10",
+  "as_of": "2026-06",
+  "source_url": "https://www.cbsnews.com/news/meta-data-center-workforce-academy-training/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F114",
+  "source_name": "Tradesmen International",
+  "published": "not stated",
+  "as_of": "2026",
+  "source_url": "https://www.tradesmeninternational.com/news-events/the-skilled-trades-behind-data-center-construction-and-how-to-staff-them/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F115",
+  "source_name": "IBEW, The Electrical Worker",
+  "published": "2025-05-01",
+  "as_of": "2025-05-01",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F116",
+  "source_name": "IBEW, The Electrical Worker",
+  "published": "2025-05-01",
+  "as_of": "2025-05-01",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F117",
+  "source_name": "IBEW, The Electrical Worker",
+  "published": "2025-05-01",
+  "as_of": "2025-05-01",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F118",
+  "source_name": "IBEW, The Electrical Worker",
+  "published": "2025-05-01",
+  "as_of": "2025 (project plan)",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F119",
+  "source_name": "IBEW, The Electrical Worker",
+  "published": "2025-05-01",
+  "as_of": "2025-05-01",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F120",
+  "source_name": "NPR via New England Public Media",
+  "published": "2026-09-07",
+  "as_of": "2026-09",
+  "source_url": "https://www.nepm.org/2026-09-07/union-electricians-welcome-data-center-boom",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F121",
+  "source_name": "NPR via New England Public Media",
+  "published": "2026-09-07",
+  "as_of": "2026-09",
+  "source_url": "https://www.nepm.org/2026-09-07/union-electricians-welcome-data-center-boom",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F122",
+  "source_name": "NPR via New England Public Media",
+  "published": "2026-09-07",
+  "as_of": "2026-09",
+  "source_url": "https://www.nepm.org/2026-09-07/union-electricians-welcome-data-center-boom",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F123",
+  "source_name": "Data Center Frontier (sponsored, Schneider Electric example)",
+  "published": "2026-11-09",
+  "as_of": "study, undated",
+  "source_url": "https://www.datacenterfrontier.com/sponsored/article/55416347/the-case-for-prefabricated-power-in-ai-data-centers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F124",
+  "source_name": "Flex (vendor page)",
+  "published": "not stated",
+  "as_of": "vendor claim, undated",
+  "source_url": "https://flex.com/resources/prefabricated-modular-data-center-solutions/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F125",
+  "source_name": "BLS Occupational Outlook Handbook, Electricians",
+  "published": "not stated",
+  "as_of": "2026 (current handbook page)",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F126",
+  "source_name": "BLS Occupational Outlook Handbook, Electricians",
+  "published": "not stated",
+  "as_of": "2026 (current handbook page)",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F127",
+  "source_name": "BLS Occupational Outlook Handbook, Electricians",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F128",
+  "source_name": "BLS Occupational Outlook Handbook, Electricians",
+  "published": "not stated",
+  "as_of": "2026 (current handbook page)",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F129",
+  "source_name": "Richmond Electricians' JATC Local 666 listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/63f39a26932fba001d600797",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F130",
+  "source_name": "Richmond Electricians' JATC Local 666 listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/63f39a26932fba001d600797",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F131",
+  "source_name": "Richmond Electricians' JATC Local 666 listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/63f39a26932fba001d600797",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F132",
+  "source_name": "Richmond Electricians' JATC Local 666 listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/63f39a26932fba001d600797",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F133",
+  "source_name": "Richmond Electricians' JATC Local 666 listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/63f39a26932fba001d600797",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F134",
+  "source_name": "Contra Costa County Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/68efc115386d6861fbf7fe88",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F135",
+  "source_name": "Contra Costa County Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/68efc115386d6861fbf7fe88",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F136",
+  "source_name": "Contra Costa County Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/68efc115386d6861fbf7fe88",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F137",
+  "source_name": "Contra Costa County Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/68efc115386d6861fbf7fe88",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F138",
+  "source_name": "Contra Costa County Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/68efc115386d6861fbf7fe88",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F139",
+  "source_name": "Contra Costa County Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/68efc115386d6861fbf7fe88",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F140",
+  "source_name": "Contra Costa County Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/68efc115386d6861fbf7fe88",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F141",
+  "source_name": "Contra Costa County Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/68efc115386d6861fbf7fe88",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F142",
+  "source_name": "Oregon-Columbia NECA-IBEW JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/63efdb3eecdf60001e741bc1",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F143",
+  "source_name": "Oregon-Columbia NECA-IBEW JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/63efdb3eecdf60001e741bc1",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F144",
+  "source_name": "Oregon-Columbia NECA-IBEW JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "1/1/26",
+  "source_url": "https://hirevets.shrm.org/jobs/63efdb3eecdf60001e741bc1",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F145",
+  "source_name": "IBEW Local 96 and Worcester Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/66d9a40acda8060030b5bd6c",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F146",
+  "source_name": "IBEW Local 96 and Worcester Electrical JATC listing on Hire Vets (SHRM)",
+  "published": "not stated",
+  "as_of": "current posting (2026 access)",
+  "source_url": "https://hirevets.shrm.org/jobs/66d9a40acda8060030b5bd6c",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F147",
+  "source_name": "Washington CareerBridge, Inside Wireman program 4185",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://careerbridge.wa.gov/learn/program/4185",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F148",
+  "source_name": "Washington CareerBridge, Inside Wireman program 4185",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://careerbridge.wa.gov/learn/program/4185",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F149",
+  "source_name": "Independent Electrical Contractors (IEC), Apprenticeship",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://www.ieci.org/apprenticeship",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F150",
+  "source_name": "Independent Electrical Contractors (IEC), Apprenticeship",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://www.ieci.org/apprenticeship",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F151",
+  "source_name": "Independent Electrical Contractors (IEC), Apprenticeship",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://www.ieci.org/apprenticeship",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F152",
+  "source_name": "Independent Electrical Contractors (IEC), Apprenticeship",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://www.ieci.org/apprenticeship",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F153",
+  "source_name": "Carolinas ABC, Upstate Electrical Apprenticeship",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://abccarolinas.org/carolinas-abc-chapter-upstate-electrical-apprenticeship/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F154",
+  "source_name": "Carolinas ABC, Upstate Electrical Apprenticeship",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://abccarolinas.org/carolinas-abc-chapter-upstate-electrical-apprenticeship/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F155",
+  "source_name": "Virginia Administrative Code 18VAC50-30-39",
+  "published": "2025-04-01",
+  "as_of": "effective April 1, 2025",
+  "source_url": "https://law.lis.virginia.gov/admincode/title18/agency50/chapter30/section39/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F156",
+  "source_name": "Virginia Administrative Code 18VAC50-30-39",
+  "published": "2025-04-01",
+  "as_of": "effective April 1, 2025",
+  "source_url": "https://law.lis.virginia.gov/admincode/title18/agency50/chapter30/section39/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F157",
+  "source_name": "Virginia Administrative Code 18VAC50-30-39",
+  "published": "2025-04-01",
+  "as_of": "effective April 1, 2025",
+  "source_url": "https://law.lis.virginia.gov/admincode/title18/agency50/chapter30/section39/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F158",
+  "source_name": "Virginia Administrative Code 18VAC50-30-39",
+  "published": "2025-04-01",
+  "as_of": "effective April 1, 2025",
+  "source_url": "https://law.lis.virginia.gov/admincode/title18/agency50/chapter30/section39/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F159",
+  "source_name": "Virginia Administrative Code 18VAC50-30-39",
+  "published": "2025-04-01",
+  "as_of": "effective April 1, 2025",
+  "source_url": "https://law.lis.virginia.gov/admincode/title18/agency50/chapter30/section39/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F160",
+  "source_name": "Virginia Administrative Code 18VAC50-22-30",
+  "published": "not stated",
+  "as_of": "current regulation text (2026 access)",
+  "source_url": "https://law.lis.virginia.gov/admincode/title18/agency50/chapter22/section30/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F161",
+  "source_name": "Texas Department of Licensing and Regulation, Journeyman Electrician license",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://www.tdlr.texas.gov/electricians/apply/individuals/journeyman-electrician.htm",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F162",
+  "source_name": "Texas Department of Licensing and Regulation, Master Electrician license",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://www.tdlr.texas.gov/electricians/apply/individuals/master-electrician.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F163",
+  "source_name": "Texas Department of Licensing and Regulation, Electrician Continuing Education",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://www.tdlr.texas.gov/electricians/elecce.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F164",
+  "source_name": "Texas Department of Licensing and Regulation, Electricians",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://www.tdlr.texas.gov/electricians/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F165",
+  "source_name": "Connecticut Department of Consumer Protection, Electrician consumer facts",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://portal.ct.gov/dcp/common-elements/consumer-facts-and-contacts/electrician",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F166",
+  "source_name": "Connecticut DCP, Electrical Journeyperson - Equivalent Experience and Training",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://portal.ct.gov/dcp/license-services-division/all-license-applications/electrical-journeyperson---equivalent-experience-and-training",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F167",
+  "source_name": "Connecticut Department of Consumer Protection, Electrician consumer facts",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://portal.ct.gov/dcp/common-elements/consumer-facts-and-contacts/electrician",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F168",
+  "source_name": "Connecticut DCP, Electrical License",
+  "published": "not stated",
+  "as_of": "2026 access",
+  "source_url": "https://portal.ct.gov/dcp/license-services-division/all-license-applications/electrical-license",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F169",
+  "source_name": "IBEW (ibew.org)",
+  "published": "2025-05-01",
+  "as_of": "2025",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F170",
+  "source_name": "IBEW (ibew.org)",
+  "published": "2025-05-01",
+  "as_of": "2025",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F171",
+  "source_name": "IBEW (ibew.org)",
+  "published": "2025-05-01",
+  "as_of": "2025",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F172",
+  "source_name": "IBEW Local 26 travelers page",
+  "published": "not stated",
+  "as_of": "not stated",
+  "source_url": "https://ibewlocal26.org/member-resources/travelers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F173",
+  "source_name": "IBEW Local 26 travelers page",
+  "published": "not stated",
+  "as_of": "not stated",
+  "source_url": "https://ibewlocal26.org/member-resources/travelers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F174",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "2026",
+  "source_url": "https://fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F175",
+  "source_name": "Data Center Frontier (sponsored by IBEW Local 26)",
+  "published": "2023-10-04",
+  "as_of": "2023",
+  "source_url": "https://datacenterfrontier.com/sponsored/article/33012179/ibew-local-26-neca-labor-management-cooperation-committee-trust-fund-in-defense-of-data-centers-remember-the-electricians",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F176",
+  "source_name": "IBEW (ibew.org)",
+  "published": "2021-12-14",
+  "as_of": "2021",
+  "source_url": "https://ibew.org/?p=16497",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F177",
+  "source_name": "Rivet (blog)",
+  "published": "2026-11-14",
+  "as_of": "2026",
+  "source_url": "https://www.rivet.work/blog/where-have-all-the-traveling-electricians-gone",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F178",
+  "source_name": "iRecruit (blog)",
+  "published": "2026-11-07",
+  "as_of": "November 2026",
+  "source_url": "https://www.irecruit.co/insights/data-center-electrician-jobs-demand-pay-how-to-get-hired",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F179",
+  "source_name": "iRecruit (blog)",
+  "published": "2026-11-07",
+  "as_of": "November 2026",
+  "source_url": "https://www.irecruit.co/insights/data-center-electrician-jobs-demand-pay-how-to-get-hired",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F180",
+  "source_name": "HR Dive",
+  "published": "2026-08-28",
+  "as_of": "2026",
+  "source_url": "https://www.hrdive.com/news/employers-offer-loan-repayment-re-recruiting-to-attract-skilled-labor/829077/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F181",
+  "source_name": "HR Dive",
+  "published": "2026-08-28",
+  "as_of": "2026",
+  "source_url": "https://www.hrdive.com/news/employers-offer-loan-repayment-re-recruiting-to-attract-skilled-labor/829077/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F182",
+  "source_name": "HR Dive",
+  "published": "2026-08-28",
+  "as_of": "2026",
+  "source_url": "https://www.hrdive.com/news/employers-offer-loan-repayment-re-recruiting-to-attract-skilled-labor/829077/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F183",
+  "source_name": "Construction Dive",
+  "published": "2026-06-11",
+  "as_of": "June 2026",
+  "source_url": "https://constructiondive.com/news/meta-workforce-academy-data-center-construction/822698/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F184",
+  "source_name": "Construction Dive",
+  "published": "2026-06-11",
+  "as_of": "June 2026",
+  "source_url": "https://constructiondive.com/news/meta-workforce-academy-data-center-construction/822698/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F185",
+  "source_name": "Staffing Industry Analysts",
+  "published": "2026-06-15",
+  "as_of": "June 2026",
+  "source_url": "https://www.staffingindustry.com/editorial/industrial-staffing-report/meta-provides-115m-to-train-workers-on-data-center-construction-skills",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F186",
+  "source_name": "Boston Globe",
+  "published": "2026-07-29 (date from URL)",
+  "as_of": "July 2026",
+  "source_url": "https://bostonglobe.com/2026/07/29/business/ai-companies-recruit-workers-thousands",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F187",
+  "source_name": "Boston Globe",
+  "published": "2026-07-29 (date from URL)",
+  "as_of": "2026-2029",
+  "source_url": "https://bostonglobe.com/2026/07/29/business/ai-companies-recruit-workers-thousands",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F188",
+  "source_name": "Boston Globe",
+  "published": "2026-07-29 (date from URL)",
+  "as_of": "2026",
+  "source_url": "https://bostonglobe.com/2026/07/29/business/ai-companies-recruit-workers-thousands",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F189",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "2026",
+  "source_url": "https://fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F190",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "2022-2024",
+  "source_url": "https://fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F191",
+  "source_name": "M.C. Dean apprenticeship page",
+  "published": "not stated",
+  "as_of": "not stated",
+  "source_url": "https://www.mcdean.com/apprentice-with-mcdean/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F192",
+  "source_name": "Rosendin employee-owned page",
+  "published": "not stated",
+  "as_of": "2000",
+  "source_url": "https://www.rosendin.com/employee-owned/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F193",
+  "source_name": "Rosendin employee-owned page",
+  "published": "not stated",
+  "as_of": "not stated",
+  "source_url": "https://www.rosendin.com/employee-owned/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F194",
+  "source_name": "Microsoft Source",
+  "published": "2026-09-21",
+  "as_of": "September 2026",
+  "source_url": "https://news.microsoft.com/source/features/work-life/microsoft-datacenter-academy-helps-launch-tech-careers/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F195",
+  "source_name": "Microsoft Source",
+  "published": "2026-09-21",
+  "as_of": "September 2026",
+  "source_url": "https://news.microsoft.com/source/features/work-life/microsoft-datacenter-academy-helps-launch-tech-careers/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F196",
+  "source_name": "Microsoft Source",
+  "published": "2026-09-21",
+  "as_of": "September 2026",
+  "source_url": "https://news.microsoft.com/source/features/work-life/microsoft-datacenter-academy-helps-launch-tech-careers/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F197",
+  "source_name": "Google Data Centers",
+  "published": "2025-11-14",
+  "as_of": "by 2030",
+  "source_url": "https://datacenters.google/google-announces-initiative-to-boost-texas-electrician-workforce/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F198",
+  "source_name": "Google Data Centers",
+  "published": "2025-11-14",
+  "as_of": "by 2030",
+  "source_url": "https://datacenters.google/google-announces-initiative-to-boost-texas-electrician-workforce/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F199",
+  "source_name": "Google blog",
+  "published": "not stated",
+  "as_of": "2025 announcement",
+  "source_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/electrical-workers-ai-training/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F200",
+  "source_name": "IBEW (ibew.org)",
+  "published": "2026-08-01",
+  "as_of": "June 2026 announcement",
+  "source_url": "https://ibew.org/google-funding-means-more-jobs-training-for-ibew-members/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F201",
+  "source_name": "Germanna Community College",
+  "published": "not stated",
+  "as_of": "not stated (page year not shown)",
+  "source_url": "https://germanna.edu/about-germanna/news-events/germanna-launches-new-infrastructure-program",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F202",
+  "source_name": "Germanna Community College",
+  "published": "not stated",
+  "as_of": "not stated (page year not shown)",
+  "source_url": "https://germanna.edu/about-germanna/news-events/germanna-launches-new-infrastructure-program",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F203",
+  "source_name": "NCEO",
+  "published": "2026-07-02",
+  "as_of": "March-April 2026",
+  "source_url": "https://www.nceo.org/employee-ownership-blog/how-are-esops-recruiting-and-retaining-employees",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F204",
+  "source_name": "NCEO",
+  "published": "2026-07-08",
+  "as_of": "2026 survey",
+  "source_url": "https://www.nceo.org/employee-ownership-blog/new-study-shows-esop-companies-have-lower-turnover-rates",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F205",
+  "source_name": "NCEO",
+  "published": "2026-07-08",
+  "as_of": "2026 comparison",
+  "source_url": "https://www.nceo.org/employee-ownership-blog/new-study-shows-esop-companies-have-lower-turnover-rates",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F206",
+  "source_name": "ServiceTitan",
+  "published": "2026-06-29",
+  "as_of": "12 months ending January 2026",
+  "source_url": "https://www.servicetitan.com/toolbox/state-of-the-trades/trends/technician-tenure-turnover-by-trade",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F207",
+  "source_name": "Google careers posting via AnitaB.org job board",
+  "published": "not stated",
+  "as_of": "posting date not stated (posting closed)",
+  "source_url": "https://jobs.anitab.org/companies/google-24698/jobs/63713441-data-center-technician-critical-infrastructure-public-sector",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F208",
+  "source_name": "Google careers posting via AnitaB.org job board",
+  "published": "not stated",
+  "as_of": "posting date not stated (posting closed)",
+  "source_url": "https://jobs.anitab.org/companies/google-24698/jobs/63713441-data-center-technician-critical-infrastructure-public-sector",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F209",
+  "source_name": "BLS Occupational Outlook Handbook: Electricians",
+  "published": "not stated",
+  "as_of": "2025",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F210",
+  "source_name": "BLS Occupational Outlook Handbook: Electricians",
+  "published": "not stated",
+  "as_of": "2025",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F211",
+  "source_name": "BLS Occupational Outlook Handbook: Electricians",
+  "published": "not stated",
+  "as_of": "2025",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F212",
+  "source_name": "BLS OEWS public API, series OEUM004790000000047211104 (code 04 = annual mean wage)",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM004790000000047211104?startyear=2024&endyear=2025",
+  "status": "VERIFIED-WF"
+ },
+ {
+  "id": "F213",
+  "source_name": "BLS OEWS public API, series OEUM001910000000047211104 (code 04 = annual mean wage)",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001910000000047211104?startyear=2024&endyear=2025",
+  "status": "VERIFIED-WF"
+ },
+ {
+  "id": "F214",
+  "source_name": "BLS OEWS public API, series OEUM003806000000047211104 (code 04 = annual mean wage)",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000047211104?startyear=2024&endyear=2025",
+  "status": "VERIFIED-WF"
+ },
+ {
+  "id": "F215",
+  "source_name": "BLS OEWS public API, series OEUM001814000000047211104 (code 04 = annual mean wage)",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001814000000047211104?startyear=2024&endyear=2025",
+  "status": "VERIFIED-WF"
+ },
+ {
+  "id": "F216",
+  "source_name": "BLS OEWS public API, series OEUM001206000000047211104 (code 04 = annual mean wage)",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001206000000047211104?startyear=2024&endyear=2025",
+  "status": "VERIFIED-WF"
+ },
+ {
+  "id": "F217",
+  "source_name": "BLS OEWS public API, series OEUM001698000000047211104 (code 04 = annual mean wage)",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001698000000047211104?startyear=2024&endyear=2025",
+  "status": "VERIFIED-WF"
+ },
+ {
+  "id": "F218",
+  "source_name": "IBEW Local 26 Inside Wireman job calls",
+  "published": "not stated",
+  "as_of": "page as fetched 2026-12-06",
+  "source_url": "https://ibewlocal26.org/job-calls/inside-wireman",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F219",
+  "source_name": "IBEW Local 26 Inside Wireman job calls",
+  "published": "not stated",
+  "as_of": "page as fetched 2026-12-06",
+  "source_url": "https://ibewlocal26.org/job-calls/inside-wireman",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F220",
+  "source_name": "IBEW Local 26 Inside Wireman job calls",
+  "published": "not stated",
+  "as_of": "page as fetched 2026-12-06",
+  "source_url": "https://ibewlocal26.org/job-calls/inside-wireman",
+  "status": "CORRECTED"
+ },
+ {
+  "id": "F221",
+  "source_name": "IBEW Journal: The Data Center Surge",
+  "published": "not stated",
+  "as_of": "2025 article",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F222",
+  "source_name": "IBEW Journal: The Data Center Surge",
+  "published": "not stated",
+  "as_of": "2025 article",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F223",
+  "source_name": "IBEW Journal: The Data Center Surge",
+  "published": "not stated",
+  "as_of": "2025 article",
+  "source_url": "https://ibew.org/the-data-center-surge-a-new-generation-of-ibew-jobs/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F224",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "March 2026",
+  "source_url": "https://www.fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F225",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "decade from 2026",
+  "source_url": "https://www.fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F226",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "March 2026",
+  "source_url": "https://www.fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F227",
+  "source_name": "BLS Census of Fatal Occupational Injuries chart",
+  "published": "not stated",
+  "as_of": "2024",
+  "source_url": "https://www.bls.gov/charts/census-of-fatal-occupational-injuries/rate-and-number-of-fatal-work-injuries-in-selected-occupations.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F228",
+  "source_name": "Google posting via AnitaB.org job board",
+  "published": "not stated",
+  "as_of": "posting as fetched 2026-12-06 (date not stated)",
+  "source_url": "https://jobs.anitab.org/companies/google-24698/jobs/73178919-data-center-facilities-technician-ii-electrical",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F229",
+  "source_name": "Google posting via AnitaB.org job board",
+  "published": "not stated",
+  "as_of": "posting as fetched 2026-12-06 (date not stated)",
+  "source_url": "https://jobs.anitab.org/companies/google-24698/jobs/73178919-data-center-facilities-technician-ii-electrical",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F230",
+  "source_name": "Microsoft posting via AnitaB.org job board",
+  "published": "not stated",
+  "as_of": "posting no longer accepting applications (date not stated)",
+  "source_url": "https://jobs.anitab.org/companies/microsoft/jobs/67104044-data-center-technician",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F231",
+  "source_name": "Interstates careers page (employer)",
+  "published": "not stated",
+  "as_of": "page as fetched 2026-12-06",
+  "source_url": "https://www.interstates.com/careers/electrician-careers",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F232",
+  "source_name": "BLS Occupational Outlook Handbook: Line Installers and Repairers",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F233",
+  "source_name": "BLS Occupational Outlook Handbook: Line Installers and Repairers",
+  "published": "not stated",
+  "as_of": "2025-2035",
+  "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/line-installers-and-repairers.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F234",
+  "source_name": "BLS Occupational Outlook Handbook: Electrical and Electronics Installers and Repairers",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/electrical-and-electronics-installers-and-repairers.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F235",
+  "source_name": "BLS Occupational Outlook Handbook: Construction and Building Inspectors",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/construction-and-building-inspectors.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F236",
+  "source_name": "BLS Occupational Outlook Handbook: Construction and Building Inspectors",
+  "published": "not stated",
+  "as_of": "2025-2035",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/construction-and-building-inspectors.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F237",
+  "source_name": "BLS Occupational Outlook Handbook: Cost Estimators",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F238",
+  "source_name": "BLS Occupational Outlook Handbook: Cost Estimators",
+  "published": "not stated",
+  "as_of": "2025-2035",
+  "source_url": "https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F239",
+  "source_name": "BLS Occupational Outlook Handbook: Construction Managers",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://www.bls.gov/ooh/management/construction-managers.htm",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F240",
+  "source_name": "BLS Occupational Outlook Handbook: Solar Photovoltaic Installers",
+  "published": "not stated",
+  "as_of": "May 2025",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/solar-photovoltaic-installers.htm",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F241",
+  "source_name": "Consulting-Specifying Engineer (CSE)",
+  "published": "not stated",
+  "as_of": "not stated",
+  "source_url": "https://www.csemag.com/emergency-and-standby-power-in-hospitals/",
+  "status": "MECH-PASS"
+ },
+ {
+  "id": "F242",
+  "source_name": "CNBC",
+  "published": "November 28, 2026",
+  "as_of": "November 28, 2026",
+  "source_url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "F243",
+  "source_name": "Indeed (career salaries page)",
+  "published": "not stated",
+  "as_of": "not stated",
+  "source_url": "https://www.indeed.com/career/data-center-construction/salaries",
+  "status": "CORRECTED"
+ },
+ {
+  "id": "F244",
+  "source_name": "Fortune, quoting Jason Furman (Harvard economist)",
+  "published": "October 7, 2025",
+  "as_of": "October 7, 2025",
+  "source_url": "https://fortune.com/2025/10/07/data-centers-gdp-growth-zero-first-half-2025-jason-furman-harvard-economist/",
+  "status": "CORRECTED"
+ },
+ {
+  "id": "F245",
+  "source_name": "IRS Publication 463",
+  "published": "not stated",
+  "as_of": "not stated",
+  "source_url": "https://www.irs.gov/publications/p463",
+  "status": "VERIFIED"
+ },
+ {
+  "id": "P1",
+  "source_name": "Turner & Townsend Data Centre Construction Cost Index 2026-27",
+  "published": "not stated on page",
+  "as_of": "2026-27 index",
+  "source_url": "https://www.turnerandtownsend.com/insights/data-centre-construction-cost-index-2026-27/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P2",
+  "source_name": "IBEW, A 21st Century Gold Rush",
+  "published": "not stated on page",
+  "as_of": "undated IBEW article",
+  "source_url": "https://ibew.org/a-21st-century-goldrushinside-the-race-to-store-the-worlds-data/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P3",
+  "source_name": "IBEW, A 21st Century Gold Rush",
+  "published": "not stated on page",
+  "as_of": "undated IBEW article",
+  "source_url": "https://ibew.org/a-21st-century-goldrushinside-the-race-to-store-the-worlds-data/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P4",
+  "source_name": "IBEW, A 21st Century Gold Rush",
+  "published": "not stated on page",
+  "as_of": "undated IBEW article",
+  "source_url": "https://ibew.org/a-21st-century-goldrushinside-the-race-to-store-the-worlds-data/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P5",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "2026-03-02",
+  "source_url": "https://fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P6",
+  "source_name": "Fortune",
+  "published": "2026-03-02",
+  "as_of": "2026-03-02",
+  "source_url": "https://fortune.com/2026/03/02/ai-data-centers-electrician-shortage-gen-z-training-careers/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P7",
+  "source_name": "BLS Occupational Outlook Handbook, Electricians",
+  "published": "not stated on page",
+  "as_of": "2025-35 projections",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P8",
+  "source_name": "BLS Occupational Outlook Handbook, Electricians",
+  "published": "not stated on page",
+  "as_of": "2025-35 projections",
+  "source_url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P9",
+  "source_name": "EMCOR Group 8-K Exhibit 99.1, Q3 2026",
+  "published": "2026-10 (Q3 2026 release)",
+  "as_of": "2026-09-30",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/0000105634/000010563426000132/eme-ex991_2026930xq3.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P10",
+  "source_name": "Comfort Systems USA 8-K Exhibit 99.1, Q3 2026",
+  "published": "2026-10 (Q3 2026 release)",
+  "as_of": "2026-09-30",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/0001035983/000110465926118156/fix-ex99d1.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P11",
+  "source_name": "IES Holdings 8-K Q3 FY2026 press release",
+  "published": "2026 (Q3 FY2026 release)",
+  "as_of": "fiscal Q3 2026 (Jun 30, 2026)",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/0001048268/000104826826000131/q32026pressrelease-june.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P12",
+  "source_name": "Quanta Services press release (investors.quantaservices.com)",
+  "published": "2024-07-18",
+  "as_of": "2024-07",
+  "source_url": "https://investors.quantaservices.com/news-events/press-releases/detail/360/quanta-services-acquires-cupertino-electric-inc-a-premier-electrical-infrastructure-solutions-provider-to-the-technology-and-renewable-energy-industries",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P13",
+  "source_name": "Quanta Services press release (investors.quantaservices.com)",
+  "published": "2024-07-18",
+  "as_of": "2024 estimate",
+  "source_url": "https://investors.quantaservices.com/news-events/press-releases/detail/360/quanta-services-acquires-cupertino-electric-inc-a-premier-electrical-infrastructure-solutions-provider-to-the-technology-and-renewable-energy-industries",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P14",
+  "source_name": "EMCOR announcement via TED Magazine",
+  "published": "2025-01-14",
+  "as_of": "2025-01",
+  "source_url": "https://tedmag.com/emcor-group-to-acquire-miller-electric-company/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P15",
+  "source_name": "EMCOR announcement via TED Magazine",
+  "published": "2025-01-14",
+  "as_of": "2024 expected",
+  "source_url": "https://tedmag.com/emcor-group-to-acquire-miller-electric-company/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P16",
+  "source_name": "Dallas Innovates",
+  "published": "2025-08-21",
+  "as_of": "2025-08",
+  "source_url": "https://dallasinnovates.com/north-texas-electrical-testing-co-shermco-to-be-acquired-by-blackstone-in-1-6b-deal/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P17",
+  "source_name": "Dallas Innovates",
+  "published": "2025-08-21",
+  "as_of": "2025-08",
+  "source_url": "https://dallasinnovates.com/north-texas-electrical-testing-co-shermco-to-be-acquired-by-blackstone-in-1-6b-deal/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P18",
+  "source_name": "BLS OEWS via BLS public API, series OEUS250000000000047211101",
+  "published": "2026-05-15",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUS250000000000047211101",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P19",
+  "source_name": "BLS OEWS via BLS public API, series OEUS250000000000047211104",
+  "published": "2026-05-15",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUS250000000000047211104",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P20",
+  "source_name": "BLS OEWS via BLS public API, series OEUS090000000000047211101",
+  "published": "2026-05-15",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUS090000000000047211101",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P21",
+  "source_name": "BLS OEWS via BLS public API, series OEUS090000000000047211104",
+  "published": "2026-05-15",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUS090000000000047211104",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P22",
+  "source_name": "BLS OEWS via BLS public API, series OEUS330000000000047211101",
+  "published": "2026-05-15",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUS330000000000047211101",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P23",
+  "source_name": "BLS OEWS via BLS public API, series OEUS330000000000047211104",
+  "published": "2026-05-15",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUS330000000000047211104",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P24",
+  "source_name": "BLS OEWS via BLS public API, series OEUS440000000000047211101",
+  "published": "2026-05-15",
+  "as_of": "May 2025",
+  "source_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUS440000000000047211101",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P25",
+  "source_name": "237 CMR 13.03 (Cornell LII)",
+  "published": "",
+  "as_of": "2026-11",
+  "source_url": "https://law.cornell.edu/regulations/massachusetts/237-CMR-13-03",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P26",
+  "source_name": "Uptime Institute 16th Annual Global Data Center Survey (via 01net.it republication)",
+  "published": "2026 (July per search result)",
+  "as_of": "2026",
+  "source_url": "https://www.01net.it/uptime-institute-16th-annual-2026-global-data-center-survey-deployment-of-high-density-racks-rising-fast-operators-face-continued-recruiting-and-retention-pressures/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P27",
+  "source_name": "Uptime Institute 16th Annual Global Data Center Survey (via 01net.it republication)",
+  "published": "2026 (July per search result)",
+  "as_of": "2026",
+  "source_url": "https://www.01net.it/uptime-institute-16th-annual-2026-global-data-center-survey-deployment-of-high-density-racks-rising-fast-operators-face-continued-recruiting-and-retention-pressures/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P28",
+  "source_name": "Reliability Magazine, NFPA 70B Compliance guide",
+  "published": "not captured",
+  "as_of": "2023 edition",
+  "source_url": "https://reliamag.com/guides/nfpa-70b-compliance/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P29",
+  "source_name": "Reliability Magazine, NFPA 70B Compliance guide",
+  "published": "not captured",
+  "as_of": "2026",
+  "source_url": "https://reliamag.com/guides/nfpa-70b-compliance/",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P30",
+  "source_name": "NETA World, Technician Certification",
+  "published": "not captured",
+  "as_of": "current page",
+  "source_url": "https://netaworld.connectedcommunity.org/about/technician-certification",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P31",
+  "source_name": "NETA World, Technician Certification",
+  "published": "not captured",
+  "as_of": "current page",
+  "source_url": "https://netaworld.connectedcommunity.org/about/technician-certification",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P32",
+  "source_name": "EMCOR Group Form 10-K FY2025",
+  "published": "FY2025 10-K (filing date not captured)",
+  "as_of": "FY2025",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P33",
+  "source_name": "EMCOR Group Form 10-K FY2025",
+  "published": "FY2025 10-K (filing date not captured)",
+  "as_of": "FY2025",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P34",
+  "source_name": "EMCOR Q4 and full-year 2025 results press release",
+  "published": "2026",
+  "as_of": "2025-12-31",
+  "source_url": "https://emcorgroup.com/investor-relations/press-releases/2026-news/emcor-group-inc-reports-fourth-quarter-and-full-year-2025-results",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P35",
+  "source_name": "EMCOR Group Form 10-K FY2025",
+  "published": "FY2025 10-K (filing date not captured)",
+  "as_of": "FY2025",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P36",
+  "source_name": "EMCOR 8-K earnings release Q3 2026",
+  "published": "2026-10-29",
+  "as_of": "2026-09-30",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000132/eme-ex991_2026930xq3.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P37",
+  "source_name": "EMCOR 10-Q Q3 2026, Note 3 revenue disaggregation",
+  "published": "2026-10-29",
+  "as_of": "Q3 2026 (three months ended 2026-09-30)",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000130/eme-20260930.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P38",
+  "source_name": "EMCOR 10-Q Q3 2026, MD&A",
+  "published": "2026-10-29",
+  "as_of": "Q3 2026 and 9M 2026",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000130/eme-20260930.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P39",
+  "source_name": "Comfort Systems USA 10-Q Q3 2026, revenue by end market",
+  "published": "2026-10-22",
+  "as_of": "Q3 2026 (three months ended 2026-09-30)",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926118159/fix-20260930x10q.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P40",
+  "source_name": "Comfort Systems USA 8-K earnings release Q3 2026",
+  "published": "2026-10-22",
+  "as_of": "2026-09-30",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926118156/fix-ex99d1.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P41",
+  "source_name": "Comfort Systems USA 10-Q Q3 2026, results of operations",
+  "published": "2026-10-22",
+  "as_of": "Q3 2026",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1035983/000110465926118159/fix-20260930x10q.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P42",
+  "source_name": "Quanta Services 8-K earnings release Q3 2026",
+  "published": "2026-10-29",
+  "as_of": "2026-09-30",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526436949/d77812dex991.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P43",
+  "source_name": "Quanta Services 10-Q Q3 2026, liquidity",
+  "published": "2026-10-29",
+  "as_of": "9M 2026 (to 2026-09-30)",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000041/pwr-20260930.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P44",
+  "source_name": "MYR Group 8-K earnings release Q3 2026",
+  "published": "2026-10-28",
+  "as_of": "2026-09-30",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000051/myrg-2026930x8kxexx991.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "P45",
+  "source_name": "MYR Group 8-K earnings release Q3 2026",
+  "published": "2026-10-28",
+  "as_of": "2026-09-30",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000051/myrg-2026930x8kxexx991.htm",
+  "status": "PRE-VERIFIED"
+ },
+ {
+  "id": "T1",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T2",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T3",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T4",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T5",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T6",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T7",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T8",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T9",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T10",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T11",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T12",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T13",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T14",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T15",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T16",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T17",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T18",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T19",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T20",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T21",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T22",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T23",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "T24",
+  "source_name": "Author's review of 26 videos saved in a TikTok collection (transcripts from Whisper, or from TikTok's own captions where Whisper failed a check)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "AUTHOR-COUNT"
+ },
+ {
+  "id": "M1",
+  "source_name": "Research log for this page, counted by code (data/method.json in the repository)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "METHOD"
+ },
+ {
+  "id": "M2",
+  "source_name": "Research log for this page, counted by code (data/method.json in the repository)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "METHOD"
+ },
+ {
+  "id": "M3",
+  "source_name": "Research log for this page, counted by code (data/method.json in the repository)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "METHOD"
+ },
+ {
+  "id": "M4",
+  "source_name": "Research log for this page, counted by code (data/method.json in the repository)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "METHOD"
+ },
+ {
+  "id": "M5",
+  "source_name": "Research log for this page, counted by code (data/method.json in the repository)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "METHOD"
+ },
+ {
+  "id": "M6",
+  "source_name": "Research log for this page, counted by code (data/method.json in the repository)",
+  "published": "6 December 2026",
+  "as_of": "",
+  "source_url": "",
+  "status": "METHOD"
+ }
+]

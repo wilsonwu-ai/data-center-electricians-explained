@@ -1,0 +1,592 @@
+{
+ "two_jobs": {
+  "build": {
+   "title": "Building a data center",
+   "employer": "An electrical contractor, union or merit shop, on a project that ends",
+   "points": [
+    "45% to 70% of the construction budget goes to the electrical subcontractor, the IBEW reports [F222]",
+    "Big crews: one Maryland project expected 1,000 IBEW members on site by August 2025 [F169]",
+    "Long weeks: a December 2026 union job call planned 60 hours [F219]",
+    "Some power gear is built offsite first, such as 103 power delivery modules for Northern Virginia data centers [F105]",
+    "Ends with the build: across all US construction, layoffs and discharges ran 2.1% a month in 2025, against 1.2% for all private employers [F49, F50]"
+   ],
+   "ids": [
+    "F222",
+    "F169",
+    "F219",
+    "F105",
+    "F49",
+    "F50"
+   ]
+  },
+  "run": {
+   "title": "Running a data center",
+   "employer": "The owner, a data center landlord or a facilities manager, in a full-time job",
+   "points": [
+    "Keeps UPS systems, generators and electrical distribution up and maintained, in one Google posting [F229]",
+    "Small teams: about 30 electricians service and maintain each campus, a union leader wrote in 2023 [F175]",
+    "One Google posting: $95,000 to $134,000 base salary and 5 years of electrical experience [F228, F229]",
+    "Full-time, but 37% of operators said they struggled to retain staff in 2025, across all roles [F76]"
+   ],
+   "ids": [
+    "F229",
+    "F175",
+    "F228",
+    "F76"
+   ]
+  }
+ },
+ "path_steps": [
+  {
+   "label": "Pre-apprenticeship or school",
+   "when": "4 weeks to 1 year",
+   "detail": "Optional: a one-year college certificate [F17] or a four-week owner-funded course [F186]",
+   "ids": [
+    "F17",
+    "F186"
+   ]
+  },
+  {
+   "label": "Apprenticeship",
+   "when": "4 to 5 years",
+   "detail": "About 8,000 paid hours on the job plus 576 to 900 hours of class [F125, F130, F131, F149]; pay starts at 40% to 50% of the journeyman rate where stated [F136, F151]",
+   "ids": [
+    "F125",
+    "F130",
+    "F131",
+    "F149",
+    "F136",
+    "F151"
+   ]
+  },
+  {
+   "label": "Journeyman license",
+   "when": "After about 8,000 hours",
+   "detail": "A state exam in most states; Texas lets you sit it at 7,000 hours and licenses at 8,000 [F128, F161]",
+   "ids": [
+    "F128",
+    "F161"
+   ]
+  },
+  {
+   "label": "Specialize",
+   "when": "2 to 10 years of experience",
+   "detail": "Splicing and testing credentials ask for 2 to 10 years of experience [F11, F24]",
+   "ids": [
+    "F11",
+    "F24"
+   ]
+  },
+  {
+   "label": "Master or contractor license",
+   "when": "1 to 2 or more years as a journeyman",
+   "detail": "Virginia: 1 year as a journeyman [F158]; Texas: 12,000 hours and 2 years as a journeyman [F162]; Connecticut: contractor application after more than 2 years [F168]",
+   "ids": [
+    "F158",
+    "F162",
+    "F168"
+   ]
+  }
+ ],
+ "cert_stack": [
+  {
+   "layer": "Operations credentials",
+   "items": "Uptime Accredited Operations Specialist: 5 days, 28 hours, US$4,985 [F29, F30]; CDCTP technician course: 5 days [F33]",
+   "note": "Optional, for people who run sites",
+   "ids": [
+    "F29",
+    "F30",
+    "F33"
+   ]
+  },
+  {
+   "layer": "Specialty credentials",
+   "items": "NETA testing Levels 2 to 4 [F19]; medium-voltage splicing [F11]; NICET fire alarm [F15]; EGSA generators [F28]; BICSI cabling [F13]",
+   "note": "Industry bodies; NETA-certified technicians must work for a NETA Accredited Company [P30]",
+   "ids": [
+    "F19",
+    "F11",
+    "F15",
+    "F28",
+    "F13",
+    "P30"
+   ]
+  },
+  {
+   "layer": "Owner and vendor courses",
+   "items": "Schneider Electric free courses [F34]; Meta academy with an NCCER credential [F43]; Microsoft Datacenter Academy internships, typically 16 weeks in the Americas [F40]; AWS 12-month paid program [F44]",
+   "note": "Employer programs, not licenses",
+   "ids": [
+    "F34",
+    "F43",
+    "F40",
+    "F44"
+   ]
+  },
+  {
+   "layer": "Safety training",
+   "items": "Lockout/tagout and electrical safety training, required by federal OSHA rules [F6, F7]; NFPA 70E, an industry standard OSHA does not enforce [F8]; OSHA 10 or 30 card, voluntary under federal OSHA [F1]",
+   "note": "Part law, part standard, part employer ask [F208]",
+   "ids": [
+    "F6",
+    "F7",
+    "F8",
+    "F1",
+    "F208"
+   ]
+  },
+  {
+   "layer": "State license",
+   "items": "Journeyman, then master or contractor [F128]",
+   "note": "The law, set state by state; there is no national license",
+   "ids": [
+    "F128"
+   ]
+  }
+ ],
+ "pay_by_metro": [
+  {
+   "metro": "Chicago area",
+   "value": 94450,
+   "unit": "USD per year",
+   "measure": "annual mean wage",
+   "period": "May 2025",
+   "id": "F217"
+  },
+  {
+   "metro": "Massachusetts (statewide)",
+   "value": 81560,
+   "unit": "USD per year",
+   "measure": "annual mean wage",
+   "period": "May 2025",
+   "id": "P19"
+  },
+  {
+   "metro": "Washington DC area (includes Northern Virginia)",
+   "value": 79650,
+   "unit": "USD per year",
+   "measure": "annual mean wage",
+   "period": "May 2025",
+   "id": "F212"
+  },
+  {
+   "metro": "Columbus, Ohio area",
+   "value": 69240,
+   "unit": "USD per year",
+   "measure": "annual mean wage",
+   "period": "May 2025",
+   "id": "F215"
+  },
+  {
+   "metro": "Phoenix area",
+   "value": 64380,
+   "unit": "USD per year",
+   "measure": "annual mean wage",
+   "period": "May 2025",
+   "id": "F214"
+  },
+  {
+   "metro": "Atlanta area",
+   "value": 62020,
+   "unit": "USD per year",
+   "measure": "annual mean wage",
+   "period": "May 2025",
+   "id": "F216"
+  },
+  {
+   "metro": "Dallas-Fort Worth area",
+   "value": 59960,
+   "unit": "USD per year",
+   "measure": "annual mean wage",
+   "period": "May 2025",
+   "id": "F213"
+  }
+ ],
+ "pay_ladder": [
+  {
+   "stage": "First-year apprentice, Contra Costa County, California",
+   "pay": "$26.50 an hour",
+   "detail": "Starting wage, 40% of the journeyman rate in that union program",
+   "id": "F136"
+  },
+  {
+   "stage": "Fourth-year apprentice on data center work, IBEW Local 26",
+   "pay": "$43 an hour",
+   "detail": "One apprentice's rate, plus time-and-a-half and double time, NPR reported in September 2026",
+   "id": "F122"
+  },
+  {
+   "stage": "Journeyman on data center work",
+   "pay": "about $59.50 an hour",
+   "detail": "One example, Fortune, March 2026",
+   "id": "F224"
+  },
+  {
+   "stage": "Inside wireman, IBEW Local 26 Metro Zone",
+   "pay": "$62.00",
+   "detail": "Rate listed on the local's job-call page, December 2026",
+   "id": "F218"
+  },
+  {
+   "stage": "Data center facilities technician, electrical (one Google posting)",
+   "pay": "$95,000 to $134,000 base a year",
+   "detail": "Plus bonus, equity and benefits",
+   "id": "F228"
+  }
+ ],
+ "tiktok": [
+  {
+   "label": "The pay is high or life-changing",
+   "count": 12,
+   "of": 26,
+   "verdict": "mixed",
+   "t_id": "T14"
+  },
+  {
+   "label": "AI and the cloud giants drive demand",
+   "count": 11,
+   "of": 26,
+   "verdict": "ok",
+   "t_id": "T5"
+  },
+  {
+   "label": "A specific pay figure",
+   "count": 11,
+   "of": 26,
+   "verdict": "mixed",
+   "t_id": "T13"
+  },
+  {
+   "label": "A certificate",
+   "count": 8,
+   "of": 26,
+   "verdict": "mixed",
+   "t_id": "T12"
+  },
+  {
+   "label": "Apprenticeship as the way in",
+   "count": 7,
+   "of": 26,
+   "verdict": "ok",
+   "t_id": "T6"
+  },
+  {
+   "label": "A free training program",
+   "count": 5,
+   "of": 26,
+   "verdict": "mixed",
+   "t_id": "T18"
+  },
+  {
+   "label": "Narrow, repetitive work",
+   "count": 4,
+   "of": 26,
+   "verdict": "unchecked",
+   "t_id": "T22"
+  },
+  {
+   "label": "Overtime",
+   "count": 3,
+   "of": 26,
+   "verdict": "ok",
+   "t_id": "T9"
+  },
+  {
+   "label": "Long shifts",
+   "count": 3,
+   "of": 26,
+   "verdict": "mixed",
+   "t_id": "T15"
+  },
+  {
+   "label": "Work ends when the build ends",
+   "count": 3,
+   "of": 26,
+   "verdict": "mixed",
+   "t_id": "T17"
+  },
+  {
+   "label": "Per diem",
+   "count": 2,
+   "of": 26,
+   "verdict": "mixed",
+   "t_id": "T10"
+  }
+ ],
+ "transfer": [
+  {
+   "role": "Construction management",
+   "pay": "$114,990 median [F239]",
+   "gap": "Foreman and superintendent roles first, on one contractor's ladder [F231]",
+   "ids": [
+    "F239",
+    "F231"
+   ]
+  },
+  {
+   "role": "Substation and relay repair",
+   "pay": "$103,020 median [F234]",
+   "gap": "A separate repair specialty; I did not research its training",
+   "ids": [
+    "F234"
+   ]
+  },
+  {
+   "role": "Power lines",
+   "pay": "$95,320 median; jobs projected to grow 10% from 2025 to 2035 [F232, F233]",
+   "gap": "Line work has its own training; not researched",
+   "ids": [
+    "F232",
+    "F233"
+   ]
+  },
+  {
+   "role": "Data center operations",
+   "pay": "$95,000 to $134,000 base in one Google posting [F228]",
+   "gap": "5 years of electrical experience in that posting [F229]",
+   "ids": [
+    "F228",
+    "F229"
+   ]
+  },
+  {
+   "role": "Estimating",
+   "pay": "$78,740 median; jobs projected to fall 3% from 2025 to 2035 [F237, F238]",
+   "gap": "Some electricians move into estimating, says one contractor [F231]",
+   "ids": [
+    "F237",
+    "F238",
+    "F231"
+   ]
+  },
+  {
+   "role": "Inspection",
+   "pay": "$74,690 median; about 14,800 openings a year from 2025 to 2035 [F235, F236]",
+   "gap": "Inspector credentials; not researched",
+   "ids": [
+    "F235",
+    "F236"
+   ]
+  },
+  {
+   "role": "Solar",
+   "pay": "$53,140 median; jobs projected to grow 37% from 2025 to 2035 [F240]",
+   "gap": "Pays less than the $63,190 electrician median [F127]",
+   "ids": [
+    "F240",
+    "F127"
+   ]
+  },
+  {
+   "role": "Testing and commissioning",
+   "pay": "Not found",
+   "gap": "NETA Level 3 lists 5 years of experience, and the employer must be NETA accredited [F23, P30]",
+   "ids": [
+    "F23",
+    "P30"
+   ]
+  },
+  {
+   "role": "Generator and UPS service",
+   "pay": "Not found",
+   "gap": "The EGSA journeyman generator credential asks for 3 years as a generator technician [F28]",
+   "ids": [
+    "F28"
+   ]
+  },
+  {
+   "role": "Hospitals",
+   "pay": "Not found",
+   "gap": "NEC Article 517: life safety and critical loads back on within 10 seconds [F241]",
+   "ids": [
+    "F241"
+   ]
+  },
+  {
+   "role": "Fire alarm and controls",
+   "pay": "Not found",
+   "gap": "NICET fire alarm levels ask for 6 months to 10 years of experience [F15, F16]",
+   "ids": [
+    "F15",
+    "F16"
+   ]
+  },
+  {
+   "role": "Factory-built power rooms",
+   "pay": "Not found",
+   "gap": "Shop work instead of site work; Faith Technologies will invest $80.5 million in a Louisiana plant [F99]",
+   "ids": [
+    "F99"
+   ]
+  },
+  {
+   "role": "Chip and battery plants",
+   "pay": "Not found",
+   "gap": "No sourced figure; MMR Group's planned plant will make modular systems for data centers and semiconductors [F96]",
+   "ids": [
+    "F96"
+   ]
+  }
+ ],
+ "employers": [
+  {
+   "phase": "Design",
+   "who": "Engineers and design-build firms plan the power system, and some build it offsite [F105]",
+   "examples": [
+    "M.C. Dean"
+   ],
+   "ids": [
+    "F105"
+   ]
+  },
+  {
+   "phase": "Build",
+   "who": "Electrical contractors and their prefab shops; the EC&M Top 50 reported $80.417 billion of 2025 revenue [F106]",
+   "examples": [
+    "Rosendin",
+    "Cupertino Electric (Quanta)",
+    "MMR Group",
+    "Faith Technologies",
+    "EMCOR",
+    "Comfort Systems USA",
+    "IES Holdings",
+    "MYR Group",
+    "Wayne J. Griffin Electric"
+   ],
+   "ids": [
+    "F106",
+    "F91",
+    "F93",
+    "F95",
+    "F98",
+    "P37",
+    "P39",
+    "P11",
+    "P45",
+    "F102"
+   ]
+  },
+  {
+   "phase": "Commission and test",
+   "who": "Commissioning agents and NETA-accredited testing firms, up to whole-building tests [F26, P30]",
+   "examples": [],
+   "ids": [
+    "F26",
+    "P30"
+   ]
+  },
+  {
+   "phase": "Operate",
+   "who": "Owners, landlords and facilities managers, with small full-time teams [F175]",
+   "examples": [
+    "Equinix",
+    "CBRE",
+    "Google",
+    "Meta",
+    "Microsoft",
+    "Amazon"
+   ],
+   "ids": [
+    "F175",
+    "F109",
+    "F111",
+    "F228",
+    "F116",
+    "F194",
+    "F44"
+   ]
+  },
+  {
+   "phase": "Maintain",
+   "who": "Contractors that stay after handover for maintenance and service [F101]",
+   "examples": [
+    "Faith Technologies"
+   ],
+   "ids": [
+    "F101"
+   ]
+  },
+  {
+   "phase": "Supply the people",
+   "who": "Union halls and staffing firms; close to half of IBEW Local 26 members' work is at data centers [F120]",
+   "examples": [
+    "IBEW Local 26",
+    "IBEW Local 24",
+    "IBEW Local 446",
+    "Tradesmen International"
+   ],
+   "ids": [
+    "F120",
+    "F169",
+    "F115",
+    "F114"
+   ]
+  }
+ ],
+ "churn": [
+  {
+   "metric": "Construction quits",
+   "value": "1.8% a month",
+   "population": "US construction, all trades",
+   "period": "2025 average of monthly rates",
+   "definition": "Workers who left on their own; all private employers: 2.2% [F46]",
+   "id": "F45"
+  },
+  {
+   "metric": "Construction layoffs and discharges",
+   "value": "2.1% a month",
+   "population": "US construction, all trades",
+   "period": "2025 average of monthly rates",
+   "definition": "Separations the employer started; all private employers: 1.2% [F50]",
+   "id": "F49"
+  },
+  {
+   "metric": "Construction total separations",
+   "value": "4.0% a month",
+   "population": "US construction, all trades",
+   "period": "2025 average of monthly rates",
+   "definition": "Quits, layoffs and other exits such as retirements; all private employers: 3.6% [F48]",
+   "id": "F47"
+  },
+  {
+   "metric": "Electricians leaving the occupation",
+   "value": "7.6% a year",
+   "population": "US electricians",
+   "period": "2025 to 2035, projected",
+   "definition": "Leaving the labor force (2.6%) plus moving to another occupation (5.0%); all occupations: 9.7% [F55, F56, F60]",
+   "id": "F57"
+  },
+  {
+   "metric": "Construction apprentices who completed",
+   "value": "24.8%",
+   "population": "US construction apprentices, all trades",
+   "period": "registered January 2013 to June 2023",
+   "definition": "40.1% cancelled and 35.0% were still registered [F67]",
+   "id": "F66"
+  },
+  {
+   "metric": "Operators struggling to retain staff",
+   "value": "37%",
+   "population": "Data center operators worldwide, all roles",
+   "period": "2025 Uptime survey",
+   "definition": "A share of operators, not a turnover rate",
+   "id": "F76"
+  },
+  {
+   "metric": "Leavers who left within two years",
+   "value": "41%",
+   "population": "People who left data center operators, all roles",
+   "period": "2024 Uptime report",
+   "definition": "A share of leavers, not of all staff",
+   "id": "F74"
+  },
+  {
+   "metric": "Median years with current employer",
+   "value": "3.9 years",
+   "population": "US construction wage and salary workers",
+   "period": "January 2026",
+   "definition": "All wage and salary workers: 4.1 years [F86]",
+   "id": "F86"
+  }
+ ]
+}

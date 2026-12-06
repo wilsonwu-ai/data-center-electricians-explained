@@ -1,0 +1,32 @@
+[
+ {
+  "id": "M1",
+  "claim": "I transcribed the 26 videos: 17 with Whisper, an open-source speech-to-text model, and 9 from TikTok's own captions where the Whisper text failed a check against those captions; 8,904 words in all.",
+  "number": "26; 17; 9; 8,904"
+ },
+ {
+  "id": "M2",
+  "claim": "6 research tracks collected 252 claims, each with a number, a quote and a source page; code saved 124 of the 126 source pages.",
+  "number": "6; 252; 124; 126"
+ },
+ {
+  "id": "M3",
+  "claim": "Code found the number and the quote on the saved page for 200 of those 252 claims; 46 did not match exactly and 6 sat on the 2 pages code could not save.",
+  "number": "200; 252; 46; 6; 2"
+ },
+ {
+  "id": "M4",
+  "claim": "A second reviewer checked 53 claims (46 that did not match, 1 whose page could not be saved, and a random 6 that did): 49 confirmed, 3 corrected, 1 flagged as out of date and 0 unsupported. All 6 random matches held up.",
+  "number": "53; 46; 1; 6; 49; 3; 1; 0; 6"
+ },
+ {
+  "id": "M5",
+  "claim": "I traced 5 specific claims from the videos to an original source: 2 confirmed, 2 said something different, and 1 had no source I could find.",
+  "number": "5; 2; 2; 1"
+ },
+ {
+  "id": "M6",
+  "claim": "The finished ledger holds 245 facts collected for this page and 45 checked in my November 2026 research; 5 claims were dropped and 6 duplicates merged.",
+  "number": "245; 45; 2026; 5; 6"
+ }
+]

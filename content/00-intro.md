@@ -1,0 +1,14 @@
+<p class="standfirst">AI data centers are pulling hard on electricians. I saved 26 TikTok videos of people talking about the work [T1], and 12 of them call the pay high or life-changing [T14]. I am not an electrician, so I checked the claims against government data, union and employer pages, company filings and news reports. Here is what holds up: plain words first, sources underneath.</p>
+
+<div class="short-answer" markdown="1">
+**The short answer**
+
+- **The job.** Most data center electricians build: they install power systems for electrical contractors, on projects that end. The IBEW, the International Brotherhood of Electrical Workers, reports that 45% to 70% of a data center's construction budget goes to the electrical subcontractor [F222]. A smaller group runs finished sites as salaried technicians.
+- **The path.** A paid apprenticeship of 4 to 5 years [F125], with about 8,000 hours on the job plus classes [F130, F149], then a state exam. There is no national license: most states license electricians themselves [F128].
+- **The certificates.** I found no "data center electrician certification." What counts is the state license, safety training (part federal law, part industry standards such as NFPA 70E, which OSHA, the federal safety agency, says it does not enforce [F8]) and specialty credentials such as electrical testing levels [F19].
+- **The pay.** The median US electrician earned $63,190 in May 2025 [F127]. Journeymen, meaning fully qualified electricians, earn about $59.50 an hour on data center work in one example Fortune reports [F224], and the weeks run long: a December 2026 union job call planned 60 hours [F219].
+- **Who hires.** Electrical contractors build, testing firms check the work, and cloud companies, data center landlords and facility managers run the sites. At EMCOR, a large listed contractor, 56% of third-quarter 2026 US electrical construction revenue came from what it calls network and communications work [P37].
+- **Recruiting and training.** Union halls call in travelers, members from other areas, and contractors such as DPR Construction pay living allowances to workers who relocate [F180]. The biggest data center owners now fund training: Google announced support to train 100,000 electrical workers and 30,000 new apprentices [F35], and Meta announced an initial $115 million first-year investment in a trades academy [F41].
+- **Churn.** No source measures turnover for data center electricians. In 2025, construction workers quit less often than the private-sector average, 1.8% a month against 2.2%, but were laid off more often, 2.1% against 1.2% [F45, F46, F49, F50]. In one study of US construction apprentices (all trades) registered from 2013 to June 2023, 24.8% completed their program, 40.1% cancelled and 35.0% were still registered [F66, F67].
+
+</div>
